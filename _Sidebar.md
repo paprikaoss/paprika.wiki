@@ -1,0 +1,21 @@
+**🇺🇸 English**
+- [Home](Home)
+- [Getting started](Getting-started)
+- [Agents and MCP](Agents-and-MCP)
+- [Using the canvas](Using-the-canvas)
+- [Team sync](Team-sync)
+- [Architecture](Architecture)
+- [Contributing](Contributing)
+- [Releases](Releases)
+- [FAQ](FAQ)
+
+**🇧🇷 Português**
+- [Início](Inicio)
+- [Primeiros passos](Primeiros-passos)
+- [Agentes e MCP](Agentes-e-MCP)
+- [Usando o canvas](Usando-o-canvas)
+- [Trabalho em time](Trabalho-em-time)
+- [Arquitetura](Arquitetura)
+- [Contribuindo](Contribuindo)
+- [Lançamentos](Lancamentos)
+- [Perguntas frequentes](Perguntas-frequentes)

@@ -1,0 +1,1 @@
+This wiki summarizes; the source of truth is [`docs/`](https://github.com/leonardo-moraes360/paprika/tree/main/docs) and [paprikaspice.org/docs](https://paprikaspice.org/docs/). · Esta wiki resume; a fonte da verdade é [`docs/`](https://github.com/leonardo-moraes360/paprika/tree/main/docs) e o site.
